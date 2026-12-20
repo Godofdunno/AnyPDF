@@ -1,0 +1,101 @@
+/* 1. Reset default browser spacing */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f5f5fa;
+  color: #33333b;
+}
+
+/* 2. Navbar using Flexbox */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.logo span {
+  color: #e5322d; /* iLovePDF-style red accent */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #33333b;
+  margin-left: 24px;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #e5322d;
+}
+
+/* 3. Main layout & Hero */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #62626e;
+}
+
+/* 4. Responsive Card Grid */
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.tool-card {
+  background-color: #ffffff;
+  padding: 28px 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tool-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.tool-card .icon {
+  font-size: 2rem;
+  margin-bottom: 14px;
+}
+
+.tool-card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.tool-card p {
+  font-size: 0.95rem;
+  color: #62626e;
+  line-height: 1.4;
+}
