@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merge PDF — MyPDF</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">My<span>PDF</span></a>
+    <nav class="nav-links">
+      <a href="index.html">All Tools</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Merge PDF files</h1>
+      <p>Select 2 or more PDFs and combine them into one file right in your browser.</p>
+    </section>
+
+    <section class="upload-box">
+      <input type="file" id="fileInput" accept="application/pdf" multiple hidden />
+      <label for="fileInput" class="btn-primary">Select PDF files</label>
+      <p class="hint">Pick at least 2 PDF files to merge</p>
+
+      <ul id="fileList" class="file-list"></ul>
+
+      <button id="mergeBtn" class="btn-merge" disabled>Merge PDFs</button>
+    </section>
+  </main>
+
+  <!-- Load pdf-lib from a CDN, then our own script -->
+  <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+  <script src="merge.js"></script>
+</body>
+</html>

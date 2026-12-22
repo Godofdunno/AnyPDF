@@ -96,3 +96,62 @@ body {
   color: #62626e;
   line-height: 1.4;
 }
+
+/* Keep link cards and logo looking clean */
+a.tool-card, a.logo {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Upload area */
+.upload-box {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 2px dashed #d0d0dc;
+  border-radius: 16px;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.btn-primary, .btn-merge {
+  display: inline-block;
+  background-color: #e5322d;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover, .btn-merge:hover:not(:disabled) {
+  background-color: #c8231e;
+}
+
+.hint {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: #62626e;
+}
+
+.file-list {
+  list-style: none;
+  margin: 24px 0;
+  text-align: left;
+}
+
+.file-list li {
+  background-color: #f5f5fa;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.btn-merge:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
